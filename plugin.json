@@ -1,7 +1,7 @@
 {
     "id": "main_vision",
     "name": "主视觉",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "author": "演播室2",
     "description": "直播场景插件：主视觉画面",
     "api_version": ">=2.0.0 <3.0.0",
